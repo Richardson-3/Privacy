@@ -1,0 +1,32 @@
+{
+  "name": "private-health-data-sharing",
+  "version": "1.0.0",
+  "description": "隐私健康数据共享 dApp - 使用 Zama FHE 技术",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:simple": "hardhat run scripts/deploy-simple.js --network sepolia",
+    "verify": "hardhat verify --network sepolia",
+    "node": "hardhat node"
+  },
+  "keywords": [
+    "fhevm",
+    "zama",
+    "privacy",
+    "healthcare",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "BSD-3-Clause-Clear",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.19.0",
+    "solc": "^0.8.24"
+  },
+  "dependencies": {
+    "fhevm": "^0.6.2"
+  }
+}
